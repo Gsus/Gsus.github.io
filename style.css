@@ -492,6 +492,10 @@ body.dark #portfolio {
 	transition: all 0.6s;
 }
 
+.card img {
+	border-radius: 0.625rem;
+}
+
 .card:hover img,
 .card:focus-within img {
 	filter: blur(1px);
