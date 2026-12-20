@@ -525,6 +525,7 @@ body.dark .card .info {
 
 .card .info .title {
 	font-size: 1.1rem;
+	font-weight: 500;
 	line-height: 1.1;
 }
 
